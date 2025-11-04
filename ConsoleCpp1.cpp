@@ -73,6 +73,25 @@ namespace problems3
 	}
 }
 
+namespace homework_problems()
+{
+	int problem5()
+	{
+		int n;
+		cin >> n;
+		int minimal = 0;
+		int counter = 0;
+		for (int i = 0; i < n; i++)
+		{
+			int number;
+			cin >> number;
+
+			minimal = number;
+			if 
+		}
+	}
+}
+
 
 
 int main() {
